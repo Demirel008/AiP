@@ -1,0 +1,664 @@
+﻿/* 
+p {color: orange; 
+    width: 300px; 
+    text-align: justify; 
+    font: 30px/1.5 "Courier New";
+    text-indent: 50px;
+    text-decoration: line-through;}
+h1 {color: green; 
+    font-size: 50px; 
+    text-align: center;}
+h2 {color: blue; 
+    font-style: italic; 
+    font-size: 40px; 
+    font-weight: normal;}
+h3 {color: red;}
+
+b {color: rgb(243,114,90);}
+i {color: #B53AD4;}
+
+table {width: 500px; 
+    height: 300px;}
+td {text-align: center; 
+    font-weight: bold;}
+th {font-weight: normal;}
+
+a {color: red;
+	text-decoration: none;}
+*/ 
+
+/*ul i{color:red;}
+p i {color:green;}
+
+p b i{color:red;}
+
+li > b {color:red;}
+
+.eee {color: red;}
+.zzz {color: red;}
+
+.odd {color:red;}
+.eve {color:green;}
+
+.xxx {font-size: 30px;}
+
+
+.block1 {
+	color: red;
+}
+.block2 {
+	color: green;
+}
+.block3 {
+	color: blue;
+}
+
+
+.block1 {
+	color: red;
+}
+.block2 {
+	color: green;
+}
+
+
+.eee {font-size: 20px;}
+.zzz {font-size: 30px;}
+.ggg {font-size: 35px;}
+
+.eee, .zzz, .ggg {line-height: 1.5;
+                  font-family: Arial;
+                  text-align: center;}
+
+h2.header {font-size: 40px;}
+h3.header {font-size: 30px;}
+
+
+.eee i {color: red;}
+
+
+.success {
+	color: green;
+}
+.error {
+	color: red;
+}
+.large {
+	font-size: 30px;
+}
+.small {
+	font-size: 20px;
+}
+
+
+#elem1 {color: red;}
+#elem2 {color: green;}
+#elem3 {color: blue;}
+
+#block {color: red;}
+.text {font-family: Arial;}
+
+
+#elem p {color: aquamarine;}
+
+#elem .text {color: aquamarine;}
+ 
+#elem p.text {color: aquamarine;}
+
+#elem li.text {color: aquamarine;}
+
+.eee.zzz.ccc {color: aquamarine;}
+
+h2#elem.bbb {color: red;}
+
+#block h1, #block h2 {
+	text-align: center;
+}
+
+#block h1, #block h2, #block h3{
+	text-align: center;
+}
+#block h2 {
+	color: blue;
+}
+#block h3 {
+	font-size: 16px;
+	color: red;
+}
+
+#elem + li {color: red;}
+.elem + li {color: blue;}
+
+#elem ~ li {color: red;}
+
+main * p {color: red;}
+
+[title] {color: red;}
+p[title] {color: red;}
+p[title="hello"] {color: red;}
+a[href^="http://"] {color: red;}
+a[href$=".html"] {color: red;}
+p[title*="hello"] {color: red;}
+[class^="top-"] {color: red;}
+
+a:link {color: blue;}
+a:visited {color: green;}
+a:hover {color: red; text-decoration: none;}
+a:active {color: black;}
+
+a {color: blue; text-decoration: none;}
+a:hover {color: red; text-decoration: underline;}
+
+a.zzz {color: red;}
+a.zzz:hover {text-decoration: none;}
+
+#test a {color: red;}
+#test a:hover {text-decoration: none;}
+
+#block a.zzz {color: red;}
+#block a.zzz:hover {text-decoration: none;}
+
+.block a.zzz {color: red;}
+.block a.zzz:hover {text-decoration: none;}
+
+li:first-child {color: red;}
+li:last-child {color:green;}
+
+
+
+li:nth-child(3) {color: red;}
+
+li:nth-child(odd) {background: red;}
+li:nth-child(even) {background: green;}
+
+li:nth-child(3n) {color: red;}
+
+li:nth-last-child(2) {color: red;}
+
+li:only-child {color: red;}
+
+li:empty {border: 1px solid blue; width: 100px;}
+
+li:first-of-type {color: red;}
+li:last-of-type {color: green;}
+li:nth-of-type(2) {color: blue;}
+li:nth-last-of-type(2) {color: orange;}
+li:only-of-type {color: aquamarine;}
+
+li:not(.elem) {color: red;}
+
+li:not(:first-child) {color: red;}
+li:not(:first-child):not(:last-child) {color: green}
+*/
+
+/* Module 4*/
+ 
+/*
+
+#elem {
+	width: 300px;
+	height: 100px;
+	color: white;
+	background-color: orange; 
+}
+*/
+#elem1 {width: 200px;
+		height: 200px;
+		background-color: #7e89eb;}
+
+#elem2 {width: 300px;
+    	height: 200px;
+    	color: white;
+    	background-color: #4dee99;
+    	text-align: center;
+    	font-size: 30px;}
+
+
+#elem11 {
+	border-width: 5px;
+	border-style: solid;
+	border-color: blue;
+	width: 300px;
+	height: 200px;
+}
+
+#elem12 {
+	border-width: 5px;
+	border-style: dotted;
+	border-color: red;
+	width: 300px;
+	height: 200px;
+}
+
+#elem13 {
+	border-width: 2px;
+	border-style: dashed;
+	border-color: orange;
+	width: 300px;
+	height: 200px;
+}
+
+#elem14 {
+	border-width: 3px;
+	border-style: ridge;
+	border-color: purple;
+	width: 300px;
+	height: 200px;
+}
+
+#elem15 {
+	border-width: 10px;
+	border-style: double;
+	border-color: blue;
+	width: 300px;
+	height: 200px;
+}
+
+#element1{border: 1px solid red;
+		  width: 300px;
+		  height: 200px;}
+
+#element2{border: 2px dotted blue;
+		  width: 300px;
+		  height: 200px;}
+
+#element3{border: 3px dashed green;
+		  width: 300px;
+		  height: 200px;}
+
+#element4{border: 5px double orange;
+		  width: 300px;
+		  height: 200px;}
+/*
+#elem {
+	width: 300px;
+	height: 200px;
+	border-left: 3px solid orange;
+	border-top: 3px solid blue;
+	border-right: 3px solid green;
+	border-bottom: 3px solid red;
+}		  
+
+
+#elem {
+	width: 300px;
+	height: 200px;
+	border-left: 3px solid red;
+	border-top: 1px solid blue;
+	border-right: 3px dotted green;
+	border-bottom: 1px solid blue;
+}
+
+#elem {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 30px;
+}
+
+#elem {
+	border-radius: 30px;
+	width: 200px;
+	height: 200px;
+	background-color: #4dee99;
+}
+
+#elem {
+	width: 200px;
+	height: 200px;
+	border-radius: 100px;
+	border: 1px solid green;
+}
+
+#elem {
+    width: 200px;
+    height: 200px;
+    border: 1px solid green;
+    border-radius: 10px 30px 50px 70px;
+}
+
+#elem {
+    width: 200px;
+    height: 200px;
+    border: 1px solid green;
+    border-radius: 10px 30px;
+}
+
+#elem {
+    width: 200px;
+    height: 200px;
+    border: 1px solid green;
+    border-radius: 10px 30px 20px;
+}
+
+#elem {
+    width: 100px;
+    height: 100px;
+    border: 1px solid green;
+    border-radius: 50%;
+}
+
+body {background-image: url(bg.png);}
+
+body {background-image: url(bg.png);
+	  background-repeat: repeat-y;}
+*/
+body {background-image: url(bg.png);
+	  background-repeat: repeat-x;}
+/*
+ul {
+	list-style-type: square;
+}
+
+ul {
+	list-style-type: circle;
+}
+
+ul {
+	list-style-type: none;
+}
+
+ol {
+	list-style-type: lower-roman;
+}
+
+ol {
+	list-style-type: lower-alpha;
+}
+
+ol {
+	list-style-type: upper-alpha;
+}
+
+ol {
+	list-style-type: lower-greek;
+}
+
+ol {
+	list-style-type: decimal-leading-zero;
+}
+
+
+
+// Модуль 5 
+
+
+
+#parent {
+    width: 400px;
+    border: 1px dashed blue;
+}
+
+#child {
+    margin: 50px;
+    height: 300px;
+    border: 1px solid orange;
+}
+
+#parent {
+    width: 400px;
+    border: 1px dashed blue;
+}
+
+#child {
+    margin: 25px;
+    border: 1px dashed green;
+}
+
+#child1 {
+    height: 200px;
+    margin: 25px;
+    border: 1px solid red;
+}
+
+#parent {
+    width: 200px;
+    border: 1px solid red;
+}
+
+#child {
+    margin-top: 50px;
+    margin-right: 50px;
+    margin-bottom: 100px;
+    margin-left: 50px;
+    height: 100px;
+    border: 1px solid green;
+}
+
+#parent {
+    width: 200px;
+    border: 1px solid red;
+}
+
+#child {
+    margin-top: 50px;
+    margin-right: 25px;
+    margin-bottom: 50px;
+    margin-left: 25px;
+    height: 100px;
+    border: 1px solid green;
+}
+
+#parent {
+    width: 200px;
+    border: 1px solid red;
+}
+
+#child {
+    margin-top: 20px;
+    margin-right: 70px;
+    margin-bottom: 20px;
+    margin-left: 70px;
+    height: 100px;
+    border: 1px solid green;
+}
+
+#parent {
+    width: 200px;
+    border: 1px solid orange;
+}
+
+#child {
+    margin: 25px 50px 100px 10px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+#parent {
+    width: 200px;
+    border: 1px solid orange;
+}
+
+#child {
+    margin: 100px 50px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+#child {
+    margin: 25px 50px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+#child {
+    margin: 100px 50px 30px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+#parent {
+    width: 400px;
+    border: 1px solid orange;
+}
+
+#child {
+    margin: 30px 100px 50px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+#text {
+    padding: 50px;
+    width: 200px;
+    border: 1px solid red;
+    text-align: justify;
+}
+
+#text {
+    width: 500px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 1px solid green;
+    text-align: justify;
+}
+
+#text1 {
+    width: 300px;
+    padding: 10px;
+    margin-left: 50px;
+    border: 1px solid red;
+    text-align: justify;
+}
+
+#text1 {
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 100px;
+    padding-left: 30px;
+    width: 200px;
+    border: 1px solid red;
+    text-align: justify;
+}
+
+#text1 {
+    width: 300px;
+    border: 1px solid red;
+    text-align: justify;
+    padding: 10px 20px 40px;
+	box-sizing: border-box;
+}
+
+
+p {display: inline;
+	width: 100px;
+	height: 100px;
+	border: 1px solid red;
+    }
+
+a {display: block;
+	width: 100px;
+	height: 100px;
+	border: 1px solid blue;}
+
+div {
+	width: 100px;
+	height: 100px;
+	border: 1px solid red;
+	display: inline-block;
+}
+
+#parent {
+    border: 1px solid red;
+}
+
+#child1 {
+    height: 100px;
+    width: 100px;
+    border: 1px solid green;
+    margin: 10px auto;
+}
+
+#child2 {
+    height: 100px;
+    width: 200px;
+    border: 1px solid green;
+    margin: 10px auto;
+}
+
+#child3 {
+    height: 100px;
+    width: 300px;
+    border: 1px solid green;
+    margin: 10px auto;
+}
+
+.parent {
+	padding: 10px 0;
+	border: 1px solid red;
+	text-align: center;
+}
+
+
+.parent {
+	padding: 10px 10px;
+	border: 1px solid red;
+	text-align: right;
+}
+
+.parent {
+	padding: 10px 0;
+	border: 1px solid red;
+	text-align: center;
+}
+.child {
+	padding: 10px;
+	border: 1px solid green;
+	display: inline-block;
+	margin: 5px;
+}
+
+.parent {
+	padding: 10px 10px;
+	border: 1px solid red;
+	text-align: right;
+}
+.child {
+	padding: 10px ;
+	border: 1px solid green;
+	display: inline-block;
+	margin: 15px;
+}
+
+.parent {
+	padding: 10px 0;
+	border: 1px solid red;
+	text-align: right;
+}
+.child {
+	width: 100px;
+	padding: 10px;
+	border: 1px solid green;
+	display: inline-block;
+	text-align: center;
+}
+
+.parent {
+    display: inline-flex;
+    margin: 20px auto;
+    border: 1px solid red;
+	padding: 20px;
+}
+
+.child {
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+	margin: 30px;
+}
+*/
+
+.parent {
+    display: flex;
+    justify-content: space-evenly;
+    width: 900px;
+    height: 200px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.child {
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
